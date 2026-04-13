@@ -1,0 +1,11 @@
+Estado Inicial: 0
+Estado(s) Finais: 2
+
+Transicoes: 
+0, E, E, X, 1
+1, E, X, E, 1
+1, a, E, B, 1
+1, a, B, E, 1
+1, b, E, A, 1
+1, b, A, E, 1
+1, ?, ?, E, 2
